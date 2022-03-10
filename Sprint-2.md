@@ -20,3 +20,8 @@ I didn't have any problem in the spring. The hardest part was the testing, so ne
 
 ## Maxime
 I didn't have any problem with the layout, although I estimated badly which tests I would do on the layout hence it took less time than estimated.
+
+## Overall team
+We implemented most of the user stories we wanted this sprint. Our time estimates were a bit on the short side but we did not have problems associated.
+
+We did two stand up meeting which went well. 
