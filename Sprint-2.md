@@ -1,11 +1,11 @@
 ## Ana-Maria
 This week I planned to do my work between Tuesday - Thursday. However, due to an unexpected illness, I was unable to work on Tuesday and Wednesday morning. Furthermore, I underestimated how long it would take me to get around to writing Android Unit Tests, so I found myself overwhelmed with my coding task. 
 
+Going forward, I will allocate more time for unit tests, and start working earlier in order to account for unexpected events.
+
 ## Florian
 I spent too much time resolving merge conflict, but now I know that I need to run checks locally before pushing so they execute way faster.
 Also, I should ask others if the code works on their machines as there are differences apparently.
-
-Going forward, I will allocate more time for unit tests, and start working earlier in order to account for unexpected events.
 
 ## Luca (Scrum master)
 I had no particular problem this week as my tasks were mainly user interface and testing.
