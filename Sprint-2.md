@@ -17,3 +17,6 @@ Going forward, I will allocate more time for unit tests, and start working earli
 
 ## Sandra
 I didn't have any problem in the spring. The hardest part was the testing, so next time I will reserve more time for it.
+
+## Maxime
+I didn't have any problem with the layout, although I estimated badly which tests I would do on the layout hence it took less time than estimated.
