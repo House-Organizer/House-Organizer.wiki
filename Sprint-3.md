@@ -5,7 +5,7 @@
 
 
 ## Luca
-
+I implemented the layout for the settings over the weekend and it went great. However, due to personal issues (moving) I couldn't finish my tasks this week. In hindsight I should have worked more on the weekend to compensate my lack of time during the week.
 
 ## Maxime
 
