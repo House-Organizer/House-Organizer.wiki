@@ -14,7 +14,7 @@ I implemented the layout for the settings over the weekend and it went great. Ho
 Everything went great. I fixed the sign in bug on friday so people could work on firebase during the week and I added the possibility to register using email and password. Email and password took me a bit more than estimated but nothing bad.
 
 ## Sandra (Scrum master)
-
+I totally underestimated my tasks, so I spent more than 7 hours working for this sprint. Testing continues to be the part that takes me more time. While working on my user story for this sprint, more user stories emerged that will be implemented in future sprints.
 
 ## Thibaud
 
@@ -23,3 +23,4 @@ No blockings this week, however I still spent way over 7 hours of work this week
 In hindsight I should have probably contacted the TA's to get help about my end of line issue as it might be popular (I struggled to find a fix online though). And I should take more time to estimate my tasks times in the future.
 
 ## Overall team
+This sprint was harder than the previous one for most part of team due to personal issues, however we managed to implement and merge some new features as well as solve some pending bugs from last sprint.
