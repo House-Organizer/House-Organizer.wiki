@@ -1,5 +1,7 @@
 ## Ana-Maria
+Overall, this week went well. I fully implemented the task list back-end and had time to write unit tests. However, I underestimated how long it would take me to create the front-end, so the corresponding UI doesn't allow users to add or fully modify tasks yet. Furthermore, merging my work took longer than expected, so in the end I was unable to finish my smaller task of adding the anonymous user feature.
 
+In the future, I will tackle shorter tasks first, so that I have a higher chance of finishing all my tasks for the given week.
 
 ## Florian
 
