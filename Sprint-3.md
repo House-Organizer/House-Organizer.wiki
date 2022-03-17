@@ -4,7 +4,7 @@ Overall, this week went well. I fully implemented the task list back-end and had
 In the future, I will tackle shorter tasks first, so that I have a higher chance of finishing all my tasks for the given week.
 
 ## Florian
-
+This week was difficult as I have been sick for the most part especially the week-end. I managed to do the Sign Out button still but had some trouble trying to test it. My bigger task of implementing a groceries list was way out of reach for me this week. Merging took some time also and we had issues with end of lines that we fixed in the end. Next weeks I should better manage my time so I am able to do all my tasks appropriately.
 
 ## Luca
 I implemented the layout for the settings over the weekend and it went great. However, due to personal issues (moving) I couldn't finish my tasks this week. In hindsight I should have worked more on the weekend to compensate my lack of time during the week. I also lost a lot of time on testing which I could not get to work in the end.
