@@ -15,3 +15,4 @@ My time estimates for this sprint were completely wrong. I did not take into acc
 My time estimation this week was quite good. Everything went well and I didn't have any blockings. It probably comes from me getting used to the sprints and maybe from taking more but smaller tasks as well.
 
 ## Overall team
+We had multiple problems with Github.
