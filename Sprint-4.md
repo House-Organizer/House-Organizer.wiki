@@ -5,6 +5,7 @@ My week was good. I implemented the anonymous log-in quicker than expected, howe
 This is the first sprint where my time estimation was approximately correct. No big difficulties encountered this week.
 
 ## Luca
+Everything went went this week. I did all my tasks successfully and my estimate were pretty accurate. I did not have any particular blocage even though I struggle on some tasks by lack of previous experience.
 
 ## Maxime (Scrum Master)
 I had to implement an email verification for email and password login as well as setup the Firebase emulator. It took me quite a bit of time, especially problems with github. But I'm getting the hang of it and it should go smoother next times.
