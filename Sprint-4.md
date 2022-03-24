@@ -8,4 +8,4 @@
 
 ## Luca
 
-## Maxime (scrum master)
+## Maxime (Scrum Master)
