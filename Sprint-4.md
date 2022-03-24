@@ -1,4 +1,5 @@
 ## Ana-Maria
+My week was good. I implemented the anonymous log-in quicker than expected, however the task list UI took me longer to perfect and debug, so I had no time left to connect task lists to Firebase. Going forward, I will be more conservative when estimating times for tasks I'm unfamiliar with (such as Android UI).
 
 ## Florian
 This is the first sprint where my time estimation was approximately correct. No big difficulties encountered this week.
