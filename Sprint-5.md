@@ -1,6 +1,7 @@
 ## Ana-Maria
 
 ## Florian
+This week I had to setup everything so everyone will be 
 
 ## Luca
 
