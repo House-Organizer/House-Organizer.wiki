@@ -6,6 +6,7 @@ This week I had to setup everything so everyone will be able to use the firebase
 ## Luca
 
 ## Maxime 
+This sprint went well and my estimates were correct. I spent a lot more time trying to understand Espresso and the Firebase Emulator, and reading documentation than coding but this is kind of what I expected.
 
 ## Sandra
 This sprint I finished all my planned tasks. I did not have any particular difficulty and my estimates were right. Overall, everything went very well.
