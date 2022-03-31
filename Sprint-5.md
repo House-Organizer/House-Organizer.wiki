@@ -7,6 +7,7 @@
 ## Maxime 
 
 ## Sandra
+This sprint I finished all my planned tasks. I did not have any particular difficulty and my estimates were right. Overall, everything went very well.
 
 ## Thibaud (Scrum Master)
 
