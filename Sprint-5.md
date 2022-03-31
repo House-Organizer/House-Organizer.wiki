@@ -21,5 +21,7 @@ I got blocked while trying to test the calendar, which led to me giving up on th
 I also spent about 2 hours cleaning up the code and adding a few extras for the demo so my week was quite charged as the scrum master.
 
 ## Overall team
-This week had a few hiccups; having 3 people work on the emulator is nice for helping eachother but it can also imply waiting on eachother and a lot of communication, which might not be optimal. There were a few other merging issues but they got fixed and the mistakes were understood. 
-So even with these few issues along the way, the week ended smoothly and without any problem.
+This week had a few hiccups; having 3 people work on the emulators is nice for helping eachother but it can also imply waiting on eachother and a lot of communication, which might not be optimal.
+Another problem with the emulators is that they can work well on a branch but somehow fail when merged to main, this caused a lot of problems last minute and took a lot of time and effort to resolve.
+There were a few other merging issues but they got fixed and the mistakes were understood. 
+Overall we should really try not to have most of us merge on thursday, the problem is that we have classes and don't really have another time window to do it so we're more or less stuck with it...
