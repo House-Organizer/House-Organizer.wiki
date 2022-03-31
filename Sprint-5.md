@@ -1,5 +1,7 @@
 ## Ana-Maria
-Overall, this sprint went well. I am becoming more familiar with how UI works, so my UI enhancing task went well. Linking task lists to Firestore took me longer than planned because I underestimated the complexity. I chose to get things fully working over my third task of writing unit tests, which I pushed back to next sprint. In the future, I will break complex tasks into smaller ones, so that my time estimates are more likely to be correct.
+Overall, this sprint went well. I am becoming more familiar with how UI works, so my UI enhancing task went well. Linking task lists to Firestore took me longer than planned because I underestimated the complexity. I chose to get things fully working over my third task of writing unit tests, which I pushed back to next sprint.
+
+In the future, I will break complex tasks into smaller ones, so that my time estimates are more likely to be correct.
 
 ## Florian
 This week I had to setup everything so everyone will be able to use the firebase emulator to run the tests. This took me a lot of time but the solution I found was create a firebase utility to make the tests way easier to use. 
