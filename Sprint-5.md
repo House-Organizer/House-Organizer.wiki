@@ -4,6 +4,7 @@
 This week I had to setup everything so everyone will be able to use the firebase emulator to run the tests. This took me a lot of time but the solution I found was create a firebase utility to make the tests way easier to use. 
 
 ## Luca
+My tasks went pretty well this week. I managed to finish everything I wanted in time. I kind of underestimated the number of checks to do to add/remove a user so it took a bit longer but was manageable. My estimates added up to 7 hours in the end. I also managed to have my PR ready by wednesday which helped.
 
 ## Maxime 
 This sprint went well and my estimates were correct. I spent a lot more time trying to understand Espresso and the Firebase Emulator, and reading documentation than coding but this is kind of what I expected.
