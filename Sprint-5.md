@@ -11,5 +11,10 @@ This week I had to setup everything so everyone will be able to use the firebase
 This sprint I finished all my planned tasks. I did not have any particular difficulty and my estimates were right. Overall, everything went very well.
 
 ## Thibaud (Scrum Master)
+I got blocked while trying to test the calendar, which led to me giving up on the task after 3 fruitless hours, I asked Florian but he didn't get the same error as I did so we didn't get to fix it, my other task went perfectly though.
+
+I also spent about 2 hours cleaning up the code and adding a few extras for the demo so my week was quite charged as the scrum master.
 
 ## Overall team
+This week had a few hiccups; having 3 people work on the emulator is nice for helping eachother but it can also imply waiting on eachother and a lot of communication, which might not be optimal. There were a few other merging issues but they got fixed and the mistakes were understood. 
+So even with these few issues along the way, the week ended smoothly and without any problem.
