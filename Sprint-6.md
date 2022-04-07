@@ -12,6 +12,7 @@ Excluding the overtime, my estimates matched more or less the estimated time.
 ## Maxime 
 
 ## Sandra
+My tasks for this sprint were relatively easy to implement so I didn't have any significant problem. However, testing was a real challenge this week and my estimations were in the end not correct because of this.
 
 ## Thibaud
 
