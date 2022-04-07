@@ -15,6 +15,9 @@ Excluding the overtime, my estimates matched more or less the estimated time.
 My tasks for this sprint were relatively easy to implement so I didn't have any significant problem. However, testing was a real challenge this week and my estimations were in the end not correct because of this.
 
 ## Thibaud
+I spent a really long time reading through testing tutorials and documentation, fixing errors and overall getting everything about testing the calendar to work, which made my attachments task much longer as I was stuck on testing. Thankfully testing the rest of the calendar was easier once I was past all these issues so i barely took longer than expected.
+
+In hindsight I should stop underestimating how long new things can take to learn and implement, as they can easily pile up hours.
 
 ## Overall team
 This week we ran into a fair amount of testing-related issues, such as correctly using the firebase emulators. However, we cooperated and were able to overcome most of these problems, so our test coverage improved from 30-40% to 54%. 
