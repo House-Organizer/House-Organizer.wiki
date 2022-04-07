@@ -16,3 +16,6 @@ Excluding the overtime, my estimates matched more or less the estimated time.
 ## Thibaud
 
 ## Overall team
+This week we ran into a fair amount of testing-related issues, such as correctly using the firebase emulators. However, we cooperated and were able to overcome most of these problems, so our test coverage improved from 30-40% to 54%. 
+
+Overall, the team worked well together, and most of the tasks for this sprint have been accomplished.
