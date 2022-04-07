@@ -20,6 +20,6 @@ I spent a really long time reading through testing tutorials and documentation, 
 In hindsight I should stop underestimating how long new things can take to learn and implement, as they can easily pile up hours.
 
 ## Overall team
-This week we ran into a fair amount of testing-related issues, such as correctly using the firebase emulators. However, we cooperated and were able to overcome most of these problems, so our test coverage improved from 30-40% to 54%. 
+This week we ran into a fair amount of testing-related issues, such as correctly using the firebase emulators. However, we cooperated and were able to overcome most of these problems, so our test coverage improved from 30-40% to 67%. 
 
 Overall, the team worked well together, and most of the tasks for this sprint have been accomplished.
