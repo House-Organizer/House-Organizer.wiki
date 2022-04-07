@@ -1,4 +1,5 @@
 ## Ana-Maria (Scrum Master)
+Overall, my week went well. It took a while to update my local set up for testing, but other than that my testing task was alright. My task of assigning people to their tasks was surprisingly straight-forward on the UI-side, however I didn't have time to back up the new UI actions on firebase. Looking back, I spent (in my opinion) a very long time rerunning tests and reviewing code this week - in the future, I aim to establish a healthier balance between SDP and my own free time.
 
 ## Florian
 
