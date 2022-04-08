@@ -11,7 +11,7 @@ My tasks went well this week. I did some overtime in the weekend to assist Flori
 Excluding the overtime, my estimates matched more or less the estimated time.
 
 ## Maxime 
-
+My tasks went fairly well, I had to do the refactoring of the packages which had a lot of inputs from the team. I also had to test the email classes which was a lot harder, cirrus complains a lot. Hence my estimates were a bit underestimated.
 ## Sandra
 My tasks for this sprint were relatively easy to implement so I didn't have any significant problem. However, testing was a real challenge this week and my estimations were in the end not correct because of this.
 
