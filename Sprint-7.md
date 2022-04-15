@@ -5,7 +5,7 @@ My week was alright. I ended up having to change the way we're storing task list
 
 
 ## Luca
-
+This week I was responsible for implementing offline storage on the device. It went pretty well overall. I worked more than 7 hours, as I had some problems working with IO on the device and finding where files are actually stored. It is only partially tested because tasks were getting reworked in parallel of my task.
 
 ## Maxime 
 
