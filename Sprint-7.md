@@ -7,8 +7,10 @@ My week was alright. I ended up having to change the way we're storing task list
 ## Luca
 This week I was responsible for implementing offline storage on the device. It went pretty well overall. I worked more than 7 hours, as I had some problems working with IO on the device and finding where files are actually stored. It is only partially tested because tasks were getting reworked in parallel of my task.
 
-## Maxime 
+## Maxime
 
+## Sandra
+This sprint I planned to implement the use of the GPS in our app, but last sprint I run into some problems with the emulators that I couldn't solve until wednesday. For that, I end up finishing the tasks from the previous sprint and other small tasks.
 
 ## Thibaud
 Implementing my task this week went fine, I spent about 7h actually implementing the task and testing it. However when creating the PR I had a lot of issues on tests from last week that I didn't change this week, which led to me spending close to double the time on my task as the errors were cryptic and I struggled to find fixes.
