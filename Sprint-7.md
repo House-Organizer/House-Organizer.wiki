@@ -2,7 +2,8 @@
 My week was alright. I ended up having to change the way we're storing task lists on firebase, which took me an extra 2 hours on top of my task of linking task lists with households and users. Consequently, I had to push back my other sprint task (creating an expanded view of the task list). Despite having to postpone my task, I'm happy with my work this sprint, especially because I'm getting the hang of testing (nested) RecyclerViews.
 
 ## Florian (Scrum Master)
-
+My week started with the refactoring of the groceries list. It took me à lot of time as I had to start almost from scratch to meet our latest requirements. 
+Then I got to synchronize the groceries list between Firebase and the MainScreen. This also took me more time than expected due to conflits and adapting to the tasklist work.
 
 ## Luca
 This week I was responsible for implementing offline storage on the device. It went pretty well overall. I worked more than 7 hours, as I had some problems working with IO on the device and finding where files are actually stored. It is only partially tested because tasks were getting reworked in parallel of my task.
