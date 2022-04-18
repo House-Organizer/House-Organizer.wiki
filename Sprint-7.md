@@ -9,6 +9,7 @@ Then I got to synchronize the groceries list between Firebase and the MainScreen
 This week I was responsible for implementing offline storage on the device. It went pretty well overall. I worked more than 7 hours, as I had some problems working with IO on the device and finding where files are actually stored. It is only partially tested because tasks were getting reworked in parallel of my task.
 
 ## Maxime
+My task this sprint was to fix the signin tests but after spending a lot of time trying to understand what was going on I kept stumbling on different bugs which all seemed external to the two classes I implemented. I sent an email to the sdp staff for help so that I can continue working on it next sprint. 
 
 ## Sandra
 This sprint I planned to implement the use of the GPS in our app, but last sprint I run into some problems with the emulators that I couldn't solve until wednesday. For that, I end up finishing the tasks from the previous sprint and other small tasks.
