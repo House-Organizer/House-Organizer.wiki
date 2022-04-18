@@ -18,3 +18,4 @@ This sprint I planned to implement the use of the GPS in our app, but last sprin
 Implementing my task this week went fine, I spent about 7h actually implementing the task and testing it. However when creating the PR I had a lot of issues on tests from last week that I didn't change this week, which led to me spending close to double the time on my task as the errors were cryptic and I struggled to find fixes.
 
 ## Overall team
+The week was marqued with testing issues still for some of us. The second meeting revealed itself very useful because of the explanations on offline caching and planning for next week. We also saw a coverage bump to 80% which puts us above the requirement. 
