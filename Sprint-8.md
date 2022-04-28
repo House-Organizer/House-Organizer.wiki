@@ -9,7 +9,7 @@ This sprint my main task was to set up a full activity to display the groceries 
 
 
 ## Maxime
-
+I had to fix the test/signin branch and start implementing the billsharer. I wasted time trying to fix the branch and in the end it randomly worked. The billsharer is going nicely but I didn't have time to do the tests so I couldn't do a PR so as not to lower the test coverage on main. I should of done a smaller part, or allocated more time for it. The PR will probably be done early next week. 
 
 ## Sandra
 This sprint has required a lot more time than expected. I believe we have some race conditions due to the rendering on our tests which means tests don't always work even if they are correct. This implies that we have to re-run tests several times to be able to merge, which can take hours!
