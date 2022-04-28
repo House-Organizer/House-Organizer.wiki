@@ -6,6 +6,7 @@ This sprint my main task was to set up a full activity to display the groceries 
 
 
 ## Luca
+I did not have any problems with my tasks this week which were adding functionality to the information screen of a household. I lost some time because I had to adapt previous tests and also create new collections on the local emulators but it ended up not taking too long. Covergae is still goind up because we consistenly push tested code which is good but takes more time.
 
 
 ## Maxime
