@@ -2,6 +2,7 @@
 
 
 ## Florian
+This sprint my main task was to set up a full activity to display the groceries items. I was also able to add a delete button to those items. On the other hand I had difficulties merging and had to spend some time correcting other tests so they are validated and can be merged.
 
 
 ## Luca
