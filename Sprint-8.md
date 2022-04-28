@@ -16,6 +16,7 @@ This sprint has required a lot more time than expected. I believe we have some r
 Furthermore, my task this sprint was to implement the use of the GPS in our app. To do so, I had to modify how we store households and so its implementation will last one more sprint.
 
 ## Thibaud (Scrum Master)
-
+This is the first sprint where my tasks took less than the expected 7 hours (6h), so overall a quite good estimate, especially since I still have to prepare the demo. Everything went quite smoothly for my part and I don't have anything special to say.
 
 ## Overall team
+This sprint has seen both great news and bad news : A lot of work has already been pushed/was ready to be pushed on Wednesday afternoon which made Thursday way more relaxing in terms of PR reviewing and merging. We however are encountering issues with our tests not always passing, this implies having to rerun them quite a few times and leads to a lot of time needed just to be able to merge anything once its approved, thankfully this issue is planned to be addressed next sprint. Other than that the app is nicely evolving into a fully fledged one and we're starting to tackle smaller adjustments and fixes instead of adding features every week.
