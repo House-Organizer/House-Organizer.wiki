@@ -1,4 +1,5 @@
 ## Ana-Maria
+My week was ok in that I was able to complete my tasks (the main task view, as well as an offline screen). However I was unable to merge my work due to tests failing, a problem that our team had all week. I spent hours rerunning tests starting from Wednesday and at some point just gave up. In the future I aim to waste less time rerunning tests. 
 
 
 ## Florian
