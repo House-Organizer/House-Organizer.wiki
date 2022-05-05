@@ -8,7 +8,7 @@ This week I had to implement the automatic house selection using the current use
 My main task ended up taking me twice as long because I never worked with the camera on android and had to follow multiple tutorials as well as read documentation in order to get the functionality required working. The other task went fine a expected and fit my estimate. I spent time trying to figure out how one tests camera processing functions but did not manage to find anything. As I already spent more than twice the time that I should for a week, I asked Thibaud to investigate as his task fell short of time estimates.
 
 ## Maxime
-
+This week I had to implement the expense part of the billsharer, it went pretty well, didn't have too many issues.
 
 ## Sandra
 My main task this sprint was to fix the tests. Previously, we had to re-run the tests multiple times for them to pass. The problem was that tasks related to firebase might take too long sometimes making the tests fail, luckily Espresso provides a class called IdlingResource for these cases. 
