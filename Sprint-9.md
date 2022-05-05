@@ -1,5 +1,5 @@
 ## Ana-Maria
-
+This week I had 2 tasks: fixing task-list related bugs and in general wrapping up this part of the app; things went really well, but I ended up working more than expected because I forgot some issues existed (like deleting task lists when a household is deleted). I didn't have much time to work on my second task, the offline mode, because I prioritized other projects over SDP. I wrote some tests, but currently they're failing on the CI. All in all, I'm a little disappointed I was not able to improve the offline mode (even though I will have merged last sprint's PR), but I don't regret giving SDP a lower priority this week. In the future, I want to organize my time a little better so that I can merge meaningful work for all my sprint tasks.
 
 ## Florian
 This week I had to implement the automatic house selection using the current user gps position. It took me some time to figure out how to request the user permission but finally it worked and now the house selected when booting the app is the closest to your location. My main difficulty came for the testing. I could not figure out how to simulate fake locations on the CI so a part of my code stays untested for now.
