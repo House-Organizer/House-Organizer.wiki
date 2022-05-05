@@ -5,7 +5,7 @@
 
 
 ## Luca (Scrum Master)
-
+My main task ended up taking me twice as long because I never worked with the camera on android and had to follow multiple tutorials as well as read documentation in order to get the functionality required working. The other task went fine a expected and fit my estimate. I spent time trying to figure out how one tests camera processing functions but did not manage to find anything. As I already spent more than twice the time that I should for a week, I asked Thibaud to investigate as his task fell short of time estimates.
 
 ## Maxime
 
