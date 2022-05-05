@@ -24,3 +24,4 @@ In hindsight I should follow my instinct more when it comes to estimating tasks 
 Hopefully my lack of code written doesnt impact my weekly grade too badly, as I actively searched for more work and simply misestimated my task length, I am not sure what I could do better about it if it ever happens again.
 
 ## Overall team
+This sprint went fine overall. We had no problems cooperating and no conflicts between our work. We planned next week on thursday as usual and are trying to wrap things up as the end of the semester is coming. This "destabilization" sprint did not impact us that much if you don't count the extra 8 hours poured into the demanded task.
