@@ -1,0 +1,19 @@
+## Ana-Maria
+
+
+## Florian (Scrum Master)
+
+
+## Luca 
+
+
+## Maxime
+
+
+## Sandra
+
+
+## Thibaud
+This week went fine for me, I was on point with my task times estimates and cleaned up one of my older implementations on cleanup. I'm getting afraid of running out of things to implement before the end of the project, we're slowly getting into adding the smaller things and we're progressing really well so I just hope we don't run out of good tasks
+
+## Overall team
