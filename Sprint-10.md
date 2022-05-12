@@ -1,4 +1,7 @@
 ## Ana-Maria
+This week was good - first, I took the time for fixes (the assignee array & removing useless attributes of various task list-related classes). Then, I implemented 2 color themes for the app, and they're available in the settings together with the original theme we had for HouseOrganizer. This week, I'm also (finally) merging the offline mode, however I spent a lot of time trying to debug tests which fail only on Cirrus.
+
+I combined my last 2 sprint tasks into one PR - looking back, I'm happy I did this, because it helped me feel less stressed about getting my code merged.
 
 
 ## Florian (Scrum Master)
