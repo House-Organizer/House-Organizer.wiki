@@ -8,7 +8,7 @@
 I had no problems this week. I implemented the house attachment and the translations without issue. My estimates were on point and we organized for a two weeks sprint next week. Finding relevant tasks becomes harder.
 
 ## Maxime
-
+This week I had to implement the balance activity, it went mostly well but I worked a bit more than estimated because I had trouble fixing bugs concerning Tasks.
 
 ## Sandra
 
