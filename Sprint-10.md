@@ -5,7 +5,7 @@
 
 
 ## Luca 
-
+I had no problems this week. I implemented the house attachment and the translations without issue. My estimates were on point and we organized for a two weeks sprint next week. Finding relevant tasks becomes harder.
 
 ## Maxime
 
