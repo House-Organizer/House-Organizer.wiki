@@ -1,4 +1,7 @@
 ## Ana-Maria
+Overall this sprint went well. I was unable to do one of my tasks (letting the user pick a color for the custom theme, just like on Telegram), since it appears to be (almost) impossible. I tried my best to find a straightforward solution and even browsed Telegram's source code for inspiration, but had no luck even after 2 hours. In order to compensate for this task, I worked more on the offline mode. My other task, related to fixing the anonymous user feature, went well and only took me 2 hours instead of 5.
+
+Going forward, I will prefer longer (=> less) tasks instead of smaller (=> more) tasks so that I can focus better on what I have to do.
 
 ## Florian
 
