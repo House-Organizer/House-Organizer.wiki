@@ -3,6 +3,7 @@
 ## Florian
 
 ## Luca 
+My tasks went fine and my estimations for the first week were correct. I had some issue with the settings the second week but made it work. It ended up taking me less time than planned.
 
 ## Maxime
 
