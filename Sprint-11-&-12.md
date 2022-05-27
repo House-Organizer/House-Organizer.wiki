@@ -10,6 +10,7 @@ My tasks for this two weeks went very well they were the right amount of time fo
 My tasks went fine and my estimations for the first week were correct. I had some issue with the settings the second week but made it work. It ended up taking me less time than planned.
 
 ## Maxime
+This sprint I had to test the Billsharer and add the possibility to specify shares when adding an expense. Went well overall, had some trouble with Cirrus not running the tests though, so I felt blocked some of the times.
 
 ## Sandra  (Scrum Master)
 This sprint I had two main tasks: implement the facebook log in and solve the problem with the test coverage. The first week I worked on the facebook log in and it was pretty straightforward, the only problem was that GitHub was complaining about some keys exposed. After, during the second week, I tried to solve the test coverage problem, which took a lot more time than expected, I spent a lot of time trying to find the error and in the end I had to remove the use of some idling resources.
