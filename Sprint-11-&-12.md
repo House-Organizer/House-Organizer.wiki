@@ -4,6 +4,7 @@ Overall this sprint went well. I was unable to do one of my tasks (letting the u
 Going forward, I will prefer longer (=> less) tasks instead of smaller (=> more) tasks so that I can focus better on what I have to do.
 
 ## Florian
+My tasks for this two weeks went very well they were the right amount of time for what I had to do. The only problem I ran into is that when I saw that some files were not covered in the tests so I started writing some tests. But one day later this was fixxed so the test I had written were not needed anymore.
 
 ## Luca 
 My tasks went fine and my estimations for the first week were correct. I had some issue with the settings the second week but made it work. It ended up taking me less time than planned.
